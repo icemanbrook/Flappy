@@ -78,7 +78,7 @@ Bird_Game/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-link>
+git clone <https://github.com/icemanbrook/Flappy>
 ```
 
 ### 2. Open the project in VS Code
